@@ -1,5 +1,10 @@
 # Changelog
 
+## 156.0.8078.48-24 (2027/01/01)
+
+* Ungoogled Chromium 160.0.8195.91
+* Portapps 3.20.0
+
 ## 156.0.8078.48-23 (2026/10/24)
 
 * Ungoogled Chromium 156.0.8078.48
